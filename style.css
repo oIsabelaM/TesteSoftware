@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  background: #0f172a; /* azul escuro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* card central */
+.card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  width: 280px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,255,200,0.2);
+}
+
+h2 {
+  color: #22c55e;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: #334155;
+  color: white;
+}
+
+/* botão com efeito glow */
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #22c55e;
+  color: #022c22;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #4ade80;
+  box-shadow: 0 0 10px #4ade80, 0 0 20px #4ade80;
+  transform: scale(1.05);
+}
+
+#mensagem {
+  margin-top: 10px;
+  font-weight: bold;
+}
